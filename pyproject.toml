@@ -80,8 +80,10 @@ module = ["sklearn.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
+pythonpath = ["src", "."]
 testpaths = ["tests"]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 addopts = [
     "-q",
     "--cov=src/ml_batch_service",
